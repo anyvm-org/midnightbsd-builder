@@ -38,6 +38,7 @@ cat >> /etc/ssh/sshd_config <<EOF
 PermitRootLogin yes
 PasswordAuthentication yes
 AcceptEnv *
+UseDNS no
 EOF
 
 # Time zone
