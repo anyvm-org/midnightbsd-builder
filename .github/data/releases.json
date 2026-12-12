@@ -63,6 +63,15 @@
       "shutdown": "/sbin/shutdown -p now",
       "desktop": false,
       "build": true
+    },
+    {
+      "tag": "4.1.0",
+      "release": "4.1.0",
+      "arch": "x86_64",
+      "sync": "rsync,scp,sshfs,nfs,tar",
+      "shutdown": "/sbin/shutdown -p now",
+      "desktop": false,
+      "build": true
     }
   ]
 }
