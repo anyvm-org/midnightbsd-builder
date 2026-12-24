@@ -4,6 +4,7 @@
 |---------|---------|
 | 4.1.1 | ✅ (rsync,scp,sshfs,nfs,tar) |
 | 4.1.0 | ✅ (rsync,scp,sshfs,nfs,tar) |
+| 4.0.10 | ✅ (rsync,scp,sshfs,nfs,tar) |
 | 4.0.9 | ✅ (rsync,scp,sshfs,nfs,tar) |
 | 4.0.8 | ✅ (rsync,scp,sshfs,nfs,tar) |
 | 4.0.7 | ✅ (rsync,scp,sshfs,nfs,tar) |
